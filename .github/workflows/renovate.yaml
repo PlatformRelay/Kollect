@@ -44,5 +44,5 @@ jobs:
       - uses: renovatebot/github-action@acdd6bda8b035c99ce59d5675816af2aa65a1774 # v46.3.14
         with:
           configurationFile: .github/renovate-config.json
-          renovate-image: ghcr.io/renovatebot/renovate:44.240.0@sha256:e33a3330128949311ebc9c4c2ffda7452ab58da8a04e17216a03755ca3449949
+          renovate-image: ghcr.io/renovatebot/renovate:45.19.1@sha256:c035f16b5820f039e247062d441394e6d4fc3f9ee666a038ca9fddba2fe9af40
           token: ${{ secrets.RENOVATE_TOKEN }}
