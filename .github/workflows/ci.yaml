@@ -249,7 +249,7 @@ jobs:
       - uses: ./.github/actions/go-cache
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Verify generated artifacts
         run: task verify
         env:
@@ -282,7 +282,7 @@ jobs:
       - uses: ./.github/actions/go-cache
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: govulncheck
         run: task vulncheck
 
@@ -304,7 +304,7 @@ jobs:
       - uses: ./.github/actions/go-cache
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Check formatting
         run: task format:check
       - name: Install ShellCheck
@@ -760,7 +760,7 @@ jobs:
           envtest: true
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Unit tests and coverage floor
         run: task coverage
         env:
@@ -800,7 +800,7 @@ jobs:
       - uses: ./.github/actions/go-cache
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Build manager
         run: task build
 
@@ -817,7 +817,7 @@ jobs:
       - uses: ./.github/actions/go-cache
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Verify Forgejo pre-pull safeguards
         run: bash test/ci/forgejo_prepull_test.sh
       - name: Pre-pull Forgejo image
@@ -843,7 +843,7 @@ jobs:
           persist-credentials: false
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Install Helm
         env:
           HELM_VERSION: v4.3.2
@@ -869,7 +869,7 @@ jobs:
           envtest: true
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Performance snapshot (optional gate)
         run: task perf-report
         env:
@@ -984,7 +984,7 @@ jobs:
       - uses: ./.github/actions/go-cache
       - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
         with:
-          version: 3.54.0
+          version: 3.55.0
       - name: Build controller image
         run: task docker:build
 
